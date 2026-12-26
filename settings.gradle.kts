@@ -1,0 +1,9 @@
+esp-demo-android/
+  settings.gradle.kts
+  build.gradle.kts
+  gradle.properties
+  app/build.gradle.kts
+  app/src/main/AndroidManifest.xml
+  app/src/main/java/com/example/espdemo/MainActivity.kt
+  app/src/main/java/com/example/espdemo/Math3d.kt
+  app/src/main/java/com/example/espdemo/GameView.kt
